@@ -24,3 +24,13 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+to-do.txt
+
+
+chat.txt
+
+<<<<<<< HEAD
+.gitignore
+=======
+>>>>>>> main
